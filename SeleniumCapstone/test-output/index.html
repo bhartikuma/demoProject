@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Wipro_Capstone_Suite" class="navigator-link">
+              <span class="suite-name border-failed">Wipro Capstone Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Wipro_Capstone_Suite" class="navigator-link ">
+                    <span>C:\Users\sonal\eclipse-workspace\SeleniumCapstone\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Wipro_Capstone_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Wipro_Capstone_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Wipro_Capstone_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Wipro_Capstone_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Wipro_Capstone_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Wipro_Capstone_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">9 methods, 2 failed,   7 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Wipro_Capstone_Suite" class="hide-methods failed suite-Wipro_Capstone_Suite"> (hide)</a> <!-- hide-methods failed suite-Wipro_Capstone_Suite -->
+                      <a href="#" panel-name="suite-Wipro_Capstone_Suite" class="show-methods failed suite-Wipro_Capstone_Suite"> (show)</a> <!-- show-methods failed suite-Wipro_Capstone_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Wipro_Capstone_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Wipro_Capstone_Suite" title="com.wipro.tests.GUIElementsTest" class="method navigator-link" hash-for-method="testDoubleClick">testDoubleClick</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Wipro_Capstone_Suite" title="com.wipro.tests.GUIElementsTest" class="method navigator-link" hash-for-method="testTextFields">testTextFields</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Wipro_Capstone_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Wipro_Capstone_Suite" class="hide-methods passed suite-Wipro_Capstone_Suite"> (hide)</a> <!-- hide-methods passed suite-Wipro_Capstone_Suite -->
+                      <a href="#" panel-name="suite-Wipro_Capstone_Suite" class="show-methods passed suite-Wipro_Capstone_Suite"> (show)</a> <!-- show-methods passed suite-Wipro_Capstone_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Wipro_Capstone_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Wipro_Capstone_Suite" title="com.wipro.tests.GUIElementsTest" class="method navigator-link" hash-for-method="testAlert">testAlert</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Wipro_Capstone_Suite" title="com.wipro.tests.GUIElementsTest" class="method navigator-link" hash-for-method="testCheckboxes">testCheckboxes</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Wipro_Capstone_Suite" title="com.wipro.tests.GUIElementsTest" class="method navigator-link" hash-for-method="testConfirmAlert">testConfirmAlert</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Wipro_Capstone_Suite" title="com.wipro.tests.GUIElementsTest" class="method navigator-link" hash-for-method="testDatePicker">testDatePicker</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Wipro_Capstone_Suite" title="com.wipro.tests.GUIElementsTest" class="method navigator-link" hash-for-method="testDragAndDrop">testDragAndDrop</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Wipro_Capstone_Suite" title="com.wipro.tests.GUIElementsTest" class="method navigator-link" hash-for-method="testDropdowns">testDropdowns</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Wipro_Capstone_Suite" title="com.wipro.tests.GUIElementsTest" class="method navigator-link" hash-for-method="testRadioButton">testRadioButton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Wipro_Capstone_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Wipro_Capstone_Suite" class="panel Wipro_Capstone_Suite">
+          <div class="suite-Wipro_Capstone_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.wipro.tests.GUIElementsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDoubleClick">
+                  </a> <!-- testDoubleClick -->
+                  <span class="method-name">testDoubleClick</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //button[contains(text(),&apos;Double-Click Me&apos;)] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.14&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.160, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\sonal\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50628}, goog:processID: 13408, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50628/devtoo..., se:cdpVersion: 145.0.7632.160, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 23fdf9a6607963a3f5538104f00791f7
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.wipro.utils.WaitUtils.waitForElement(WaitUtils.java:13)
+	at com.wipro.pages.GUIElementsPage.performDoubleClick(GUIElementsPage.java:142)
+	at com.wipro.tests.GUIElementsTest.testDoubleClick(GUIElementsTest.java:126)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify double click action)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTextFields">
+                  </a> <!-- testTextFields -->
+                  <span class="method-name">testTextFields</span>
+                  <div class="stack-trace">java.lang.RuntimeException: java.io.FileNotFoundException: testdata\TestData.xlsx (The system cannot find the file specified)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: java.io.FileNotFoundException: testdata\TestData.xlsx (The system cannot find the file specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:216)
+	at java.base/java.io.FileInputStream.&lt;init&gt;(FileInputStream.java:157)
+	at com.wipro.utils.ExcelUtils.loadExcel(ExcelUtils.java:14)
+	at com.wipro.utils.ExcelUtils.getTestData(ExcelUtils.java:34)
+	at com.wipro.tests.GUIElementsTest.getData(GUIElementsTest.java:22)
+	... 25 more
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify all text fields accept valid input)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Wipro_Capstone_Suite-class-failed -->
+          <div class="suite-Wipro_Capstone_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.wipro.tests.GUIElementsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAlert">
+                  </a> <!-- testAlert -->
+                  <span class="method-name">testAlert</span>
+                  <em>
+(Verify simple alert handling)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckboxes">
+                  </a> <!-- testCheckboxes -->
+                  <span class="method-name">testCheckboxes</span>
+                  <em>
+(Verify checkboxes can be selected)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testConfirmAlert">
+                  </a> <!-- testConfirmAlert -->
+                  <span class="method-name">testConfirmAlert</span>
+                  <em>
+(Verify confirm alert accept)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDatePicker">
+                  </a> <!-- testDatePicker -->
+                  <span class="method-name">testDatePicker</span>
+                  <em>
+(Verify date picker input)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDragAndDrop">
+                  </a> <!-- testDragAndDrop -->
+                  <span class="method-name">testDragAndDrop</span>
+                  <em>
+(Verify drag and drop action)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDropdowns">
+                  </a> <!-- testDropdowns -->
+                  <span class="method-name">testDropdowns</span>
+                  <em>
+(Verify country and color dropdowns)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRadioButton">
+                  </a> <!-- testRadioButton -->
+                  <span class="method-name">testRadioButton</span>
+                  <em>
+(Verify gender radio button selection)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Wipro_Capstone_Suite-class-passed -->
+        </div> <!-- panel Wipro_Capstone_Suite -->
+        <div panel-name="test-xml-Wipro_Capstone_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\sonal\eclipse-workspace\SeleniumCapstone\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Wipro Capstone Suite&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;GUI Elements Automation&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.wipro.tests.GUIElementsTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- GUI Elements Automation --&gt;
+&lt;/suite&gt; &lt;!-- Wipro Capstone Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Wipro_Capstone_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Wipro Capstone Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">GUI Elements Automation (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Wipro_Capstone_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Wipro Capstone Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Wipro_Capstone_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Wipro Capstone Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Wipro_Capstone_Suite');
+function tableData_Wipro_Capstone_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(9);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testDoubleClick')
+data.setCell(0, 2, 'com.wipro.tests.GUIElementsTest')
+data.setCell(0, 3, 10595);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testDropdowns')
+data.setCell(1, 2, 'com.wipro.tests.GUIElementsTest')
+data.setCell(1, 3, 987);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testDatePicker')
+data.setCell(2, 2, 'com.wipro.tests.GUIElementsTest')
+data.setCell(2, 3, 641);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testCheckboxes')
+data.setCell(3, 2, 'com.wipro.tests.GUIElementsTest')
+data.setCell(3, 3, 582);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testRadioButton')
+data.setCell(4, 2, 'com.wipro.tests.GUIElementsTest')
+data.setCell(4, 3, 526);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testAlert')
+data.setCell(5, 2, 'com.wipro.tests.GUIElementsTest')
+data.setCell(5, 3, 351);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testConfirmAlert')
+data.setCell(6, 2, 'com.wipro.tests.GUIElementsTest')
+data.setCell(6, 3, 252);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testDragAndDrop')
+data.setCell(7, 2, 'com.wipro.tests.GUIElementsTest')
+data.setCell(7, 3, 211);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testTextFields')
+data.setCell(8, 2, 'com.wipro.tests.GUIElementsTest')
+data.setCell(8, 3, 0);
+window.suiteTableData['Wipro_Capstone_Suite']= { tableData: data, tableDiv: 'times-div-Wipro_Capstone_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 14 seconds</span>
+              <div id="times-div-Wipro_Capstone_Suite">
+              </div> <!-- times-div-Wipro_Capstone_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Wipro_Capstone_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Wipro Capstone Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Wipro_Capstone_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Wipro_Capstone_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.wipro.tests.GUIElementsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">setupReport</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-method before">
+                <span class="method-name">setupDriver</span>
+                <span class="method-start">917 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRadioButton</span>
+                <span class="method-start">11582 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRadioButton status=SUCCESS method=GUIElementsTest.testRadioButton()[pri:2, inst...)</span>
+                <span class="method-start">12112 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setupDriver</span>
+                <span class="method-start">12952 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCheckboxes</span>
+                <span class="method-start">18469 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCheckboxes status=SUCCESS method=GUIElementsTest.testCheckboxes()[pri:3, instan...)</span>
+                <span class="method-start">19053 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setupDriver</span>
+                <span class="method-start">19555 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDropdowns</span>
+                <span class="method-start">25910 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testDropdowns status=SUCCESS method=GUIElementsTest.testDropdowns()[pri:4, instance...)</span>
+                <span class="method-start">26897 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setupDriver</span>
+                <span class="method-start">27755 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDatePicker</span>
+                <span class="method-start">34906 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testDatePicker status=SUCCESS method=GUIElementsTest.testDatePicker()[pri:5, instan...)</span>
+                <span class="method-start">35552 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setupDriver</span>
+                <span class="method-start">36126 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testAlert</span>
+                <span class="method-start">42216 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testAlert status=SUCCESS method=GUIElementsTest.testAlert()[pri:6, instance:com.wip...)</span>
+                <span class="method-start">42572 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setupDriver</span>
+                <span class="method-start">43162 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testConfirmAlert</span>
+                <span class="method-start">50166 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testConfirmAlert status=SUCCESS method=GUIElementsTest.testConfirmAlert()[pri:7, in...)</span>
+                <span class="method-start">50425 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setupDriver</span>
+                <span class="method-start">51174 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testDoubleClick</span>
+                <span class="method-start">58238 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testDoubleClick status=FAILURE method=GUIElementsTest.testDoubleClick()[pri:8, inst...)</span>
+                <span class="method-start">68841 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setupDriver</span>
+                <span class="method-start">70849 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDragAndDrop</span>
+                <span class="method-start">76398 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testDragAndDrop status=SUCCESS method=GUIElementsTest.testDragAndDrop()[pri:9, inst...)</span>
+                <span class="method-start">76609 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-suite after">
+                <span class="method-name">flushReport</span>
+                <span class="method-start">77359 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

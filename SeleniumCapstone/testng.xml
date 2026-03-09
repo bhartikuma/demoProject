@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Wipro Capstone Suite" verbose="1" parallel="none">
+
+  <test name="GUI Elements Automation">
+    <classes>
+      <class name="com.wipro.tests.GUIElementsTest"/>
+    </classes>
+  </test>
+
+</suite>
